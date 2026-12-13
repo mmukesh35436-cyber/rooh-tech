@@ -1,17 +1,62 @@
 
 @import "tailwindcss";
 
+/* ROOH TECH - Luxury Corporate Theme */
+
+:root {
+  --ivory: #F5F1E8;
+  --emerald: #173D35;
+  --emerald-dark: #102E28;
+  --gold: #C6A15B;
+  --white: #FFFFFF;
+  --text-dark: #252B29;
+  --text-muted: #66716C;
+}
+
 * {
   box-sizing: border-box;
   scroll-behavior: smooth;
 }
 
+html {
+  background: var(--ivory);
+}
+
 body {
   margin: 0;
   font-family: Inter, Arial, sans-serif;
-  background: #080d18;
+  background: var(--ivory);
+  color: var(--text-dark);
 }
 
-button, a {
+button,
+a {
   cursor: pointer;
 }
+
+::selection {
+  background: var(--gold);
+  color: var(--emerald-dark);
+}
+
+button {
+  transition: all 0.25s ease;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+}
+
